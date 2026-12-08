@@ -87,7 +87,7 @@
   ]},
 { "hdr": "744", "rax": "764", "cmd": {"22": "F467"}, "freq": 1, "dbgfilter": { "to": 2022, "from": 2026 },
   "signals": [
-    {"id": "XTRAIL_ECT", "path": "Climate", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Engine coolant temperature"}
+    {"id": "XTRAIL_ECT", "path": "Climate", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Engine coolant temperature", "suggestedMetric": "engineCoolantTemperature"}
   ]},
 { "hdr": "748", "rax": "768", "fcm1": true, "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "1103"}, "freq": 1,
   "signals": [
@@ -168,7 +168,7 @@
 { "hdr": "75C", "rax": "77C", "fcm1": true, "dbg": true, "cmd": {"21": "01"}, "freq": 0.25,
   "signals": [
     {"id": "XTRAIL_STEER_ANG",              "path": "Engine",   "fmt": {"bix": 16,  "len": 16, "max": 6553,                             "div": 10,                                "unit": "degrees"           }, "name": "Steer angle"},
-    {"id": "XTRAIL_VSS",                    "path": "Movement", "fmt": {"bix": 32,  "len": 16, "max": 6553,                             "div": 10,                                "unit": "kilometersPerHour" }, "name": "Vehicle speed"},
+    {"id": "XTRAIL_VSS",                    "path": "Movement", "fmt": {"bix": 32,  "len": 16, "max": 6553,                             "div": 10,                                "unit": "kilometersPerHour" }, "name": "Vehicle speed",                     "suggestedMetric": "speed"},
     {"id": "XTRAIL_SELECTOR_POS",           "path": "Engine",   "fmt": {"bix": 48,  "len": 8,  "max": 255,                                                                        "unit": "scalar"            }, "name": "Selector position"},
     {"id": "XTRAIL_HEAD_LAMP",              "path": "Engine",   "fmt": {"bix": 56,  "len": 1,  "max": 1,                                                                          "unit": "offon"             }, "name": "Head lamp"},
     {"id": "XTRAIL_REVERSE",                "path": "Engine",   "fmt": {"bix": 57,  "len": 1,  "max": 1,                                                                          "unit": "offon"             }, "name": "Reverse"},
@@ -234,7 +234,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1406"}, "freq": 5,
   "signals": [
-    {"id": "XTRAIL_ECT_7E0", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Coolant temperature"}
+    {"id": "XTRAIL_ECT_7E0", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Coolant temperature", "suggestedMetric": "engineCoolantTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "140E"}, "freq": 1,
   "signals": [
@@ -475,7 +475,7 @@
   ]},
 { "hdr": "DA18", "rax": "18", "cmd": {"22": "2170"}, "freq": 5, "filter": { "from": 2021 }, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
-    {"id": "XTRAIL_ATF_T", "path": "Transmission", "fmt": {"bix": 232, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature"}
+    {"id": "XTRAIL_ATF_T", "path": "Transmission", "fmt": {"bix": 232, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "DA2D", "rax": "2D", "cmd": {"22": "4B00"}, "freq": 0.25, "filter": { "from": 2021 }, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
