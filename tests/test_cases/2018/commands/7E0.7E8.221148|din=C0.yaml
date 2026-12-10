@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221148|din=C0
+test_cases:
+- expected_values:
+    XTRAIL_STFT_B1_HIGH: 19
+  response: '7E80462114877'

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221208
+test_cases:
+- expected_values:
+    XTRAIL_FUEL_BASE_WIDTH: 4.39697
+  response: 7E805621208232D

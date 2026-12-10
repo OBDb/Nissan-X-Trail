@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22111F|din=C0
+test_cases:
+- expected_values:
+    XTRAIL_VARIABLE_VLV_TIM_OIL_T: 33
+  response: 7E80462111F53
+- expected_values:
+    XTRAIL_VARIABLE_VLV_TIM_OIL_T: 105
+  response: 7E80462111F9B

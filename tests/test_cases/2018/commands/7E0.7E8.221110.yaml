@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221110
+test_cases:
+- expected_values:
+    XTRAIL_EVAP_PURGE_DUTY: 10
+  response: '7E80462111014'
