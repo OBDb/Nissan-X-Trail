@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.22111A|din=C0,dout=81
 test_cases:
 - expected_values:
-    XTRAIL_DOWNSTREAM_OXYGEN_SNS_V: 0.3
-  response: 7E80462111A1E
+    XTRAIL_DOWNSTREAM_OXYGEN_SNS_V: 0
+  response: 7E80462111A00
+- expected_values:
+    XTRAIL_DOWNSTREAM_OXYGEN_SNS_V: 0.94
+  response: 7E80462111A5E

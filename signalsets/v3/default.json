@@ -25,19 +25,19 @@
   "signals": [
     {"id": "XTRAIL_STEER_ANGLE", "path": "Control", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "degrees" }, "name": "Steering wheel angle", "description": "Negative values are clockwise, positive values are counter-clockwise."}
   ]},
-{ "hdr": "740", "rax": "760", "fcm1": true, "dbg": true, "cmd": {"22": "1102"}, "freq": 0.25,
+{ "hdr": "740", "rax": "760", "fcm1": true, "cmd": {"22": "1102"}, "freq": 0.25, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
     {"id": "XTRAIL_ABS_FL_VSS", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Front left wheel speed"}
   ]},
-{ "hdr": "740", "rax": "760", "fcm1": true, "dbg": true, "cmd": {"22": "1103"}, "freq": 0.25,
+{ "hdr": "740", "rax": "760", "fcm1": true, "cmd": {"22": "1103"}, "freq": 0.25, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
     {"id": "XTRAIL_ABS_FR_VSS", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Front right wheel speed"}
   ]},
-{ "hdr": "740", "rax": "760", "fcm1": true, "dbg": true, "cmd": {"22": "1104"}, "freq": 0.25,
+{ "hdr": "740", "rax": "760", "fcm1": true, "cmd": {"22": "1104"}, "freq": 0.25, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
     {"id": "XTRAIL_ABS_RL_VSS", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Rear left wheel speed"}
   ]},
-{ "hdr": "740", "rax": "760", "fcm1": true, "dbg": true, "cmd": {"22": "1105"}, "freq": 0.25,
+{ "hdr": "740", "rax": "760", "fcm1": true, "cmd": {"22": "1105"}, "freq": 0.25, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
     {"id": "XTRAIL_ABS_RR_VSS", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed"}
   ]},
@@ -242,19 +242,19 @@
   "signals": [
     {"id": "XTRAIL_EVAP_PURGE_DUTY", "path": "Engine", "fmt": { "len": 8, "max": 127, "div": 2, "unit": "percent" }, "name": "EVAP purge duty"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "1111"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "1111"}, "freq": 5, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
     {"id": "XTRAIL_FUEL_T_7E0", "path": "Fuel", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Fuel temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dbg": true, "cmd": {"22": "1114"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "cmd": {"22": "1114"}, "freq": 5, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
     {"id": "XTRAIL_FLI_1114", "path": "Fuel", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Fuel level"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dbg": true, "cmd": {"22": "1115"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "cmd": {"22": "1115"}, "freq": 5, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
     {"id": "XTRAIL_EVAP_P_SNS_V", "path": "Fuel", "fmt": { "len": 8, "max": 5.1, "div": 50, "unit": "volts" }, "name": "EVAP system pressure sensor voltage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "1117"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "1117"}, "freq": 5, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
     {"id": "XTRAIL_LOAD_1117", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Calculated load"}
   ]},
@@ -298,7 +298,7 @@
   "signals": [
     {"id": "XTRAIL_IGN_ADVANCE", "path": "Engine", "fmt": { "len": 8, "max": 112, "min": -143, "mul": -1, "add": 112, "unit": "scalar" }, "name": "Ignition advance"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dbg": true, "cmd": {"22": "1146"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "cmd": {"22": "1146"}, "freq": 5, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
     {"id": "XTRAIL_7E0_1146_RAW", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Engine read 1146, raw"}
   ]},
@@ -318,7 +318,7 @@
   "signals": [
     {"id": "XTRAIL_FAN_DUTY", "path": "Engine", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "Cooling fan duty"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dbg": true, "cmd": {"22": "117B"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "cmd": {"22": "117B"}, "freq": 5, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
     {"id": "XTRAIL_ALT_DUTY", "path": "Electrical", "fmt": { "len": 8, "max": 127.5, "div": 2, "unit": "percent" }, "name": "Alternator duty"}
   ]},
@@ -326,7 +326,7 @@
   "signals": [
     {"id": "XTRAIL_CURRENT_RPM", "path": "Movement", "fmt": { "len": 16, "max": 819187, "mul": 25, "div": 2, "unit": "rpm" }, "name": "Current engine speed"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "1203"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "1203"}, "freq": 5, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
     {"id": "XTRAIL_MIL_DIST", "path": "Trips", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Distance traveled with the MIL on"}
   ]},
@@ -397,7 +397,7 @@
   "signals": [
     {"id": "XTRAIL_7E0_130A_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Engine read 130A, raw"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "130C"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "130C"}, "freq": 5, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
     {"id": "XTRAIL_7E0_130C_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Engine read 130C, raw"}
   ]},

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221117|din=C0,dout=81
+test_cases:
+- expected_values:
+    XTRAIL_LOAD_1117: 18.82353
+  response: '7E80462111730'
+- expected_values:
+    XTRAIL_LOAD_1117: 65.88235
+  response: 7E804621117A8

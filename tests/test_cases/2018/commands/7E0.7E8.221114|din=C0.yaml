@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221114|din=C0
+test_cases:
+- expected_values:
+    XTRAIL_FLI_1114: 12.54902
+  response: '7E80462111420'
+- expected_values:
+    XTRAIL_FLI_1114: 13.72549
+  response: '7E80462111423'
+- expected_values:
+    XTRAIL_FLI_1114: 27.45098
+  response: '7E80462111446'

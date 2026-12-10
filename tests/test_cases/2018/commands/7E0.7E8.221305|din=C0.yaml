@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221305|din=C0
+test_cases:
+- expected_values:
+    XTRAIL_BRAKE_SWITCH: 0
+  response: '7E8056213056844'
+- expected_values:
+    XTRAIL_BRAKE_SWITCH: 1
+  response: 7E8056213056C44

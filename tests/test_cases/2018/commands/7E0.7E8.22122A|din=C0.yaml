@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22122A|din=C0
+test_cases:
+- expected_values:
+    XTRAIL_CRUISE_SET_VSS: 29.475
+  response: 7E80562122A020C
+- expected_values:
+    XTRAIL_CRUISE_SET_VSS: 55.8
+  response: 7E80562122A03E0
+- expected_values:
+    XTRAIL_CRUISE_SET_VSS: 58.44375
+  response: 7E80562122A040F

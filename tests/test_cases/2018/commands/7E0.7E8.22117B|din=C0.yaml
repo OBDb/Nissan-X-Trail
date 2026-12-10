@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22117B|din=C0
+test_cases:
+- expected_values:
+    XTRAIL_ALT_DUTY: 0
+  response: 7E80462117B00
