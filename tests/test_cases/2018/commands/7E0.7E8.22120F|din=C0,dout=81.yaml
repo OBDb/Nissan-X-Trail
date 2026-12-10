@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22120F|din=C0,dout=81
+test_cases:
+- expected_values:
+    XTRAIL_VOLTAGE_MEASURED_THROTTLE_TRACK_1: 0.605
+  response: 7E80562120F0079
+- expected_values:
+    XTRAIL_VOLTAGE_MEASURED_THROTTLE_TRACK_1: 1.12
+  response: 7E80562120F00E0

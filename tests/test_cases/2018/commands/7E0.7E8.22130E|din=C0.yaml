@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22130E|din=C0
+test_cases:
+- expected_values:
+    XTRAIL_7E0_130E_RAW: 2175
+  response: 7E80562130E087F

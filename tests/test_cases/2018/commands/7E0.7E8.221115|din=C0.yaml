@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221115|din=C0
+test_cases:
+- expected_values:
+    XTRAIL_EVAP_P_SNS_V: 0
+  response: '7E80462111500'

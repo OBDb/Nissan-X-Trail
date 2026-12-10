@@ -1,8 +1,23 @@
 command_id: 7E0.7E8.221101|din=C0,dout=81
 test_cases:
 - expected_values:
+    XTRAIL_ECT_1101: 84
+  response: '7E80462110186'
+- expected_values:
+    XTRAIL_ECT_1101: 86
+  response: '7E80462110188'
+- expected_values:
     XTRAIL_ECT_1101: 87
   response: '7E80462110189'
 - expected_values:
     XTRAIL_ECT_1101: 88
   response: 7E8046211018A
+- expected_values:
+    XTRAIL_ECT_1101: 91
+  response: 7E8046211018D
+- expected_values:
+    XTRAIL_ECT_1101: 93
+  response: 7E8046211018F
+- expected_values:
+    XTRAIL_ECT_1101: 94
+  response: '7E80462110190'

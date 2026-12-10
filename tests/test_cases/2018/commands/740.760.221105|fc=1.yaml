@@ -1,0 +1,8 @@
+command_id: 740.760.221105|fc=1
+test_cases:
+- expected_values:
+    XTRAIL_ABS_RR_VSS: 0
+  response: '7600462110500'
+- expected_values:
+    XTRAIL_ABS_RR_VSS: 52
+  response: '7600462110534'
