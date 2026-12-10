@@ -4,5 +4,5 @@ test_cases:
     XTRAIL_ABS_RL_VSS: 0
   response: '7600462110400'
 - expected_values:
-    XTRAIL_ABS_RL_VSS: 53
-  response: '7600462110435'
+    XTRAIL_ABS_RL_VSS: 57
+  response: '7600462110439'
