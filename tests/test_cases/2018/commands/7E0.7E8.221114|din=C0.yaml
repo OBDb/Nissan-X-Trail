@@ -7,5 +7,11 @@ test_cases:
     XTRAIL_FLI_1114: 13.72549
   response: '7E80462111423'
 - expected_values:
+    XTRAIL_FLI_1114: 14.5098
+  response: '7E80462111425'
+- expected_values:
+    XTRAIL_FLI_1114: 18.43137
+  response: 7E8046211142F
+- expected_values:
     XTRAIL_FLI_1114: 27.45098
   response: '7E80462111446'

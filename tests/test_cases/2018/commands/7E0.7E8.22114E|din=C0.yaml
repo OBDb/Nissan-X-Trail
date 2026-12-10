@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22114E|din=C0
 test_cases:
 - expected_values:
-    XTRAIL_AF_ALPHA_B1: 20
-  response: 7E80462114E33
+    XTRAIL_AF_ALPHA_B1: 19.60784
+  response: 7E80462114E32
 - expected_values:
     XTRAIL_AF_ALPHA_B1: 24.70588
   response: 7E80462114E3F

@@ -4,6 +4,9 @@ test_cases:
     XTRAIL_ECT_1101: 84
   response: '7E80462110186'
 - expected_values:
+    XTRAIL_ECT_1101: 85
+  response: '7E80462110187'
+- expected_values:
     XTRAIL_ECT_1101: 86
   response: '7E80462110188'
 - expected_values:
@@ -13,8 +16,14 @@ test_cases:
     XTRAIL_ECT_1101: 88
   response: 7E8046211018A
 - expected_values:
+    XTRAIL_ECT_1101: 90
+  response: 7E8046211018C
+- expected_values:
     XTRAIL_ECT_1101: 91
   response: 7E8046211018D
+- expected_values:
+    XTRAIL_ECT_1101: 92
+  response: 7E8046211018E
 - expected_values:
     XTRAIL_ECT_1101: 93
   response: 7E8046211018F
