@@ -1,8 +1,14 @@
 command_id: 7E0.7E8.221103|din=C0,dout=81
 test_cases:
 - expected_values:
+    XTRAIL_VPWR_ECM: 12.72
+  response: 7E8046211039F
+- expected_values:
     XTRAIL_VPWR_ECM: 13.28
   response: 7E804621103A6
+- expected_values:
+    XTRAIL_VPWR_ECM: 13.36
+  response: 7E804621103A7
 - expected_values:
     XTRAIL_VPWR_ECM: 13.44
   response: 7E804621103A8
