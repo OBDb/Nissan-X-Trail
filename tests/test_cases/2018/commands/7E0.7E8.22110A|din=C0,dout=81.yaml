@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22110A|din=C0,dout=81
+test_cases:
+- expected_values:
+    XTRAIL_IGN_TIM_ADVANCE: 1
+  response: 7E80462110A6D

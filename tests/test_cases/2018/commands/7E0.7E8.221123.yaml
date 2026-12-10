@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221123
+test_cases:
+- expected_values:
+    XTRAIL_F_RAT_ADJ: -19
+  response: '7E80462112351'
+- expected_values:
+    XTRAIL_F_RAT_ADJ: 25
+  response: 7E8046211237D
