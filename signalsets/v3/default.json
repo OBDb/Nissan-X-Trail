@@ -660,27 +660,27 @@
   "signals": [
     {"id": "XTRAIL_ATF_T", "path": "Transmission", "fmt": {"bix": 232, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
-{ "hdr": "DA2D", "rax": "2D", "din": "03", "dbg": true, "cmd": {"22": "0100"}, "freq": 0.25,
+{ "hdr": "DA2D", "rax": "2D", "din": "03", "cmd": {"22": "0100"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "XTRAIL_STEER_ANG_DA2D", "path": "Engine", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "add": -3276.7, "unit": "degrees" }, "name": "Steering angle"}
   ]},
-{ "hdr": "DA2D", "rax": "2D", "cmd": {"22": "4B00"}, "freq": 0.25, "filter": { "from": 2021 }, "dbgfilter": { "to": 2024, "from": 2026 },
+{ "hdr": "DA2D", "rax": "2D", "cmd": {"22": "4B00"}, "freq": 0.25, "filter": { "from": 2021 }, "dbgfilter": { "to": 2023, "from": 2026 },
   "signals": [
     {"id": "XTRAIL_FL_WHL_SPD", "path": "Tires", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "kilometersPerHour" }, "name": "Front left wheel speed"}
   ]},
-{ "hdr": "DA2D", "rax": "2D", "cmd": {"22": "4B01"}, "freq": 0.25, "filter": { "from": 2021 }, "dbgfilter": { "to": 2024, "from": 2026 },
+{ "hdr": "DA2D", "rax": "2D", "cmd": {"22": "4B01"}, "freq": 0.25, "filter": { "from": 2021 }, "dbgfilter": { "to": 2023, "from": 2026 },
   "signals": [
     {"id": "XTRAIL_FR_WHL_SPD", "path": "Tires", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "kilometersPerHour" }, "name": "Front right wheel speed"}
   ]},
-{ "hdr": "DA2D", "rax": "2D", "cmd": {"22": "4B02"}, "freq": 0.25, "filter": { "from": 2021 }, "dbgfilter": { "to": 2024, "from": 2026 },
+{ "hdr": "DA2D", "rax": "2D", "cmd": {"22": "4B02"}, "freq": 0.25, "filter": { "from": 2021 }, "dbgfilter": { "to": 2023, "from": 2026 },
   "signals": [
     {"id": "XTRAIL_RL_WHL_SPD", "path": "Tires", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "kilometersPerHour" }, "name": "Rear left wheel speed"}
   ]},
-{ "hdr": "DA2D", "rax": "2D", "cmd": {"22": "4B03"}, "freq": 0.25, "filter": { "from": 2021 }, "dbgfilter": { "to": 2024, "from": 2026 },
+{ "hdr": "DA2D", "rax": "2D", "cmd": {"22": "4B03"}, "freq": 0.25, "filter": { "from": 2021 }, "dbgfilter": { "to": 2023, "from": 2026 },
   "signals": [
     {"id": "XTRAIL_RR_WHL_SPD", "path": "Tires", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed"}
   ]},
-{ "hdr": "DA2D", "rax": "2D", "din": "03", "dbg": true, "cmd": {"22": "4B0E"}, "freq": 0.25,
+{ "hdr": "DA2D", "rax": "2D", "din": "03", "cmd": {"22": "4B0E"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "XTRAIL_MAIN_BRAKE_CYL_P", "path": "Control", "fmt": { "len": 8, "max": 255, "unit": "bars" }, "name": "Main brake cylinder pressure"}
   ]}

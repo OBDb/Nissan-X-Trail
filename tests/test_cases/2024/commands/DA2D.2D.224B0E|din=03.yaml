@@ -1,0 +1,5 @@
+command_id: DA2D.2D.224B0E|din=03
+test_cases:
+- expected_values:
+    XTRAIL_MAIN_BRAKE_CYL_P: 0
+  response: 18DAF12D04624B0E00
