@@ -1,0 +1,5 @@
+command_id: DA2D.2D.224B00|f=2021-
+test_cases:
+- expected_values:
+    XTRAIL_FL_WHL_SPD: 50.45
+  response: 18DAF12D05624B0013B5

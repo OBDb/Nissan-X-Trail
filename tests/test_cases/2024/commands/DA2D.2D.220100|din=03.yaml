@@ -1,0 +1,5 @@
+command_id: DA2D.2D.220100|din=03
+test_cases:
+- expected_values:
+    XTRAIL_STEER_ANG_DA2D: 1
+  response: 18DAF12D056201008009
